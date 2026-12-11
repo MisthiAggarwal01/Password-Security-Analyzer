@@ -1,0 +1,16 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+
+# Generated PDF reports
+Password_Security_Report.pdf
+Password_Report.pdf
