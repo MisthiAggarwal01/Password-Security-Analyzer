@@ -87,3 +87,16 @@ Developed as a BSc Cyber Security academic project.
 ---
 
 **Disclaimer:** This project is developed for educational purposes. Never enter your actual personal or sensitive passwords into an untrusted application.
+
+
+
+## 📸 Project Screenshots
+
+### 1. Home Page
+![Home Page](assets/home.png)
+
+### 2. Password Analysis
+![Password Analysis](assets/analysis.png)
+
+### 3. PDF Security Report
+![PDF Report](assets/pdf_report.png)
